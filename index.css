@@ -250,3 +250,19 @@ q::after {
 #root {
   isolation: isolate;
 }
+.div1
+{
+padding: 10px;
+background-color: rgb(255, 0, 0);
+width: 80px;
+height: 80px;
+
+}
+.div2
+{
+border: 50pxz ;
+width: 50px;
+height: 50px ;
+border-radius: 50px ;
+background-color: black;
+}
